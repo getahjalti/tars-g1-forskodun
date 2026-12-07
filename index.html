@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="is" class="is-waking">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#05060f" />
+    <title>G1 · Tars ehf. · blanda</title>
+    <meta name="description" content="Vinnuútgáfa (blanda af aðalvef og kvikmyndaútgáfu) af róbótavef Tars ehf. Textinn er uppkast og ekki til birtingar." />
+    <script>
+      // Ef skriftan hleðst ekki á 5 sek. fer síðan úr vakningarham svo efnið sjáist.
+      (function () {
+        var d = document.documentElement;
+        if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.remove('is-waking');
+        setTimeout(function () {
+          if (!window.__g1Ready) d.classList.remove('is-waking');
+        }, 5000);
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/blanda-ClzxT-MH.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/blanda-DejvuYee.css">
+  </head>
+  <body>
+    <a class="skip" href="#efni">Fara beint í efnið</a>
+
+    <!-- Föst lög: himinn, ljós, róbót, tengilína, merki -->
+    <div class="sky" aria-hidden="true"></div>
+    <div class="backdrop" data-backdrop aria-hidden="true">
+      <canvas class="backdrop__scan" data-scan></canvas>
+      <div class="backdrop__ping"></div>
+      <div class="backdrop__ping backdrop__ping--late"></div>
+    </div>
+    <div class="giant" aria-hidden="true" data-giant><span>G1</span></div>
+    <canvas class="robot" data-robot aria-hidden="true"></canvas>
+    <svg class="link" data-link aria-hidden="true"><path d="" /><circle r="3.5" /></svg>
+    <div class="tag" data-tag aria-hidden="true"><span class="tag__dot"></span><span class="tag__line"></span><span class="tag__text" data-tag-text></span></div>
+    <div class="wake-veil" aria-hidden="true"></div>
+
+    <!-- Úr kvikmyndaútgáfunni: korn, svart (dýfa á undan lykilköflum), breiðtjaldsstangir, opnunartexti, tímakóði -->
+    <div class="grain" aria-hidden="true"></div>
+    <div class="black" aria-hidden="true" data-black></div>
+    <div class="bar bar--top" aria-hidden="true" data-bar></div>
+    <div class="bar bar--bottom" aria-hidden="true" data-bar></div>
+    <p class="presents" aria-hidden="true" data-presents>Tars ehf. kynnir</p>
+    <p class="slate" aria-hidden="true">Skot <span data-slate-no>01</span><span class="slate__tc" data-slate-tc>00:00:00:00</span></p>
+
+    <header class="nav" data-nav>
+      <a class="nav__name" href="#upphaf">Tars ehf.</a>
+      <nav aria-label="Aðalvalmynd">
+        <ul class="nav__links">
+          <li><a href="#hvad">G1</a></li>
+          <li><a href="#gerd">Gerð</a></li>
+          <li><a href="#hondin">Höndin</a></li>
+          <li><a href="#skynjun">Skynjun</a></li>
+          <li><a href="#utgafur">Útgáfur</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--small" href="#samband" data-react="tilt">Hafa samband</a>
+    </header>
+
+    <ol class="rail" aria-hidden="true" data-rail></ol>
+
+    <main id="efni">
+      <!-- 0 · Opnun -->
+      <section class="hero" id="upphaf" data-section data-light="blue" data-shot="face" data-side="left">
+        <div class="hero__inner">
+          <p class="eyebrow" data-reveal>Mannlegur róbóti</p>
+          <h1 class="hero__title" data-reveal>Hæ.<br />Ég er G1.</h1>
+          <p class="hero__lead" data-reveal>Tveir fætur, tvær hendur og blá lína sem kviknar þegar ég vakna. Hreyfðu músina, ég fylgist með.</p>
+          <div class="hero__actions" data-reveal>
+            <a class="btn" href="#hvad">Kynnstu mér</a>
+            <a class="btn btn--ghost" href="#samband" data-react="tilt">Hafa samband</a>
+          </div>
+        </div>
+        <p class="hero__hint" aria-hidden="true"><span></span>Skrunaðu</p>
+      </section>
+
+      <!-- 1 · Hvað er G1 -->
+      <section class="chapter" id="hvad" data-section data-light="blue" data-shot="bust" data-side="left" data-part="torso" data-part-label="Búkur · 132 cm á hæð">
+        <div class="chapter__text card" data-card>
+          <p class="eyebrow"><span class="eyebrow__num">01</span> Hvað er G1?</p>
+          <h2 data-reveal>Róbóti í mannsmynd, í stærð sem passar inn um dyrnar.</h2>
+          <p data-reveal>G1 er mannlegur róbóti frá Unitree Robotics. Hann gengur á tveimur fótum, beygir sig, snýr sér og notar hendurnar. Þegar hann þarf að ferðast er hann brotinn saman.</p>
+          <dl class="stats" data-reveal>
+            <div><dt>Hæð</dt><dd><span data-count="132">132</span><small>cm</small></dd></div>
+            <div><dt>Þyngd með rafhlöðu</dt><dd><small>um</small><span data-count="35">35</span><small>kg</small></dd></div>
+            <div><dt>Samanbrotinn</dt><dd><span data-count="69">69</span><small>cm</small></dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- 2 · Gerð: fest, fjögur skref -->
+      <section class="steps" id="gerd" data-section data-steps data-shot="upper" data-side="right">
+        <div class="steps__pin">
+          <div class="steps__head">
+            <p class="eyebrow"><span class="eyebrow__num">02</span> Hvernig hann er gerður</p>
+            <p class="steps__count" aria-hidden="true"><span data-step-now>01</span> / 04</p>
+          </div>
+          <div class="steps__cards">
+            <article class="step card" data-card data-step data-light="teal" data-part="legs" data-part-label="Hné · 0–165°">
+              <h2>23 hreyfifrelsisgráður.<br />Meira svið en þú heldur.</h2>
+              <p>Grunnútgáfan hefur 6 hreyfifrelsisgráður í hvorum fæti, 5 í hvorum armi og 1 í mitti. Mittið snýst 155° í hvora átt og hnéð beygist 165°.</p>
+            </article>
+            <article class="step card" data-card data-step data-light="violet" data-part="arms" data-part-label="Liðir · mótor í hverjum">
+              <h2>Mótor í hverjum lið.</h2>
+              <p>Hraðir og nákvæmir mótorar með loftkælingu, tvöföldum stöðunemum og krossrúllulegum af iðnaðargerð.</p>
+            </article>
+            <article class="step card" data-card data-step data-light="blue" data-part="torso" data-part-label="Raflagnir · inni í liðunum">
+              <h2>Engir lausir kaplar.</h2>
+              <p>Allar raflagnir liggja í gegnum holan miðjuás liðanna. Það sem sést utan á er skel, ekki snúrur.</p>
+            </article>
+            <article class="step card" data-card data-step data-light="amber" data-part="battery" data-part-label="Rafhlaða · 9000 mAh">
+              <h2>Um tveir tímar á hleðslu.</h2>
+              <p>Snjallrafhlaða sem smellist úr, 9000 mAh. Hleðslutækið er 54 V og 5 A.</p>
+            </article>
+          </div>
+          <div class="steps__bar" aria-hidden="true"><span data-step-bar></span></div>
+        </div>
+      </section>
+
+      <!-- Milliskot: Höndin -->
+      <section class="cine" data-section data-cine="hand" data-side="left" data-title="right" data-fade aria-hidden="true">
+        <div class="cine__pin">
+          <p class="cine__title" data-cine-title><span class="cine__num">03</span><span class="cine__words" data-words>Höndin</span></p>
+        </div>
+      </section>
+
+      <!-- 3 · Höndin -->
+      <section class="chapter" id="hondin" data-section data-light="white" data-shot="hands" data-side="left" data-part="hands" data-part-label="Hendur · fimm fingur">
+        <div class="chapter__text card" data-card>
+          <p class="eyebrow"><span class="eyebrow__num">03</span> Höndin</p>
+          <h2 data-reveal>Höndin.<br />Hún bendir á þig.</h2>
+          <p data-reveal>Á myndunum er G1 sýndur með dökkar, fimm fingra hendur til skýringar. Hvaða hönd fylgir og hvað hún getur gripið fer eftir útfærslu.</p>
+          <p data-reveal><span class="todo" data-todo>[TARS: staðfesta hvaða hönd fylgir]</span></p>
+          <button class="btn btn--ghost" type="button" data-say="nod">Heilsaðu G1</button>
+        </div>
+      </section>
+
+      <!-- Milliskot: Skynjun -->
+      <section class="cine" data-section data-cine="face" data-side="right" data-title="right-mid" aria-hidden="true">
+        <div class="cine__pin">
+          <p class="cine__title" data-cine-title><span class="cine__num">04</span><span class="cine__words" data-words>Skynjun</span></p>
+        </div>
+      </section>
+
+      <!-- 4 · Skynjun -->
+      <section class="chapter chapter--scan" id="skynjun" data-section data-light="teal" data-shot="bust" data-side="right" data-part="head" data-part-label="Höfuð · myndavél og LiDAR">
+        <div class="chapter__text card" data-card>
+          <p class="eyebrow"><span class="eyebrow__num">04</span> Skynjun</p>
+          <h2 data-reveal>Hann sér í þrívídd.</h2>
+          <ul class="ticks" data-reveal>
+            <li>Dýptarmyndavél og 3D LiDAR nema umhverfið í þrívídd</li>
+            <li>Fjórir hljóðnemar og 5 W hátalari</li>
+            <li>WiFi 6 og Bluetooth 5.2</li>
+            <li>Átta kjarna örgjörvi</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Milliskot: Hvernig hann lærir -->
+      <section class="cine" data-section data-cine="profile" data-side="left" data-title="left" data-fade aria-hidden="true">
+        <div class="cine__pin">
+          <p class="cine__title" data-cine-title><span class="cine__num">05</span><span class="cine__words" data-words>Hvernig hann lærir</span></p>
+        </div>
+      </section>
+
+      <!-- 5 · Hvernig hann lærir -->
+      <section class="chapter chapter--grid" id="laerir" data-section data-light="violet" data-shot="upper" data-side="left" data-part="arms" data-part-label="Hreyfing · þjálfuð í hermi">
+        <div class="chapter__text card" data-card>
+          <p class="eyebrow"><span class="eyebrow__num">05</span> Hvernig hreyfingarnar verða til</p>
+          <h2 data-reveal>Fyrst í hermi.<br />Svo í alvörunni.</h2>
+          <p data-reveal>Unitree þjálfar hreyfingar G1 í sýndarheimi, með styrkingarnámi og með því að herma eftir hreyfingum fólks. Það sem virkar þar er flutt yfir í róbótinn. Nýr hugbúnaður berst yfir netið.</p>
+        </div>
+      </section>
+
+      <!-- 6 · Tölur -->
+      <section class="numbers" id="tolur" data-section data-light="blue" data-shot="full" data-side="left">
+        <ul class="numbers__row">
+          <li data-reveal><span class="numbers__big" data-count="23">23</span><span class="numbers__unit">hreyfifrelsisgráður</span><span class="numbers__note">í grunnútgáfu</span></li>
+          <li data-reveal><span class="numbers__big"><small>um</small><span data-count="35">35</span></span><span class="numbers__unit">kg</span><span class="numbers__note">með rafhlöðu</span></li>
+          <li data-reveal><span class="numbers__big"><small>um</small><span data-count="2">2</span></span><span class="numbers__unit">klst.</span><span class="numbers__note">á hverri hleðslu</span></li>
+        </ul>
+      </section>
+
+      <!-- 7 · Útgáfur -->
+      <section class="chapter chapter--wide" id="utgafur" data-section data-light="blue" data-shot="full" data-side="left" data-part="hands" data-part-label="Hendur · valbúnaður á EDU">
+        <div class="chapter__text card" data-card>
+          <p class="eyebrow"><span class="eyebrow__num">06</span> Útgáfur</p>
+          <h2 data-reveal>Tvær útgáfur.</h2>
+          <div class="versions" data-reveal>
+            <div class="version">
+              <h3>G1</h3>
+              <p>Fyrir þá sem vilja kynnast mannlegum róbóta.</p>
+              <ul><li>23 hreyfifrelsisgráður</li><li>Armur ber um 2 kg (áætlað, háð stöðu)</li></ul>
+            </div>
+            <div class="version version--edu">
+              <h3>G1 EDU</h3>
+              <p>Fyrir skóla, rannsóknir og fyrirtæki sem vilja forrita hann sjálf.</p>
+              <ul><li>23–43 hreyfifrelsisgráður eftir búnaði</li><li>Armur ber um 3 kg (áætlað, háð stöðu)</li><li>Opinn fyrir eigin þróun</li></ul>
+            </div>
+          </div>
+          <p data-reveal><span class="todo" data-todo>[TARS: staðfesta hvaða útgáfur eru í boði]</span></p>
+        </div>
+      </section>
+
+      <!-- 8 · Gott að vita -->
+      <section class="chapter chapter--note" id="gott" data-section data-light="white" data-shot="full" data-side="right">
+        <div class="chapter__text card" data-card>
+          <p class="eyebrow"><span class="eyebrow__num">07</span> Gott að vita</p>
+          <h2 data-reveal>Kraftmikið tæki.</h2>
+          <p data-reveal>Halda þarf öruggri fjarlægð milli G1 og fólks og fylgja leiðbeiningum framleiðanda. Tölur á síðunni eru frá framleiðanda og geta verið mismunandi eftir útfærslu.</p>
+        </div>
+      </section>
+
+      <!-- 9 · Hafa samband -->
+      <section class="chapter chapter--contact" id="samband" data-section data-light="amber" data-shot="full" data-side="left">
+        <div class="chapter__text card" data-card>
+          <p class="eyebrow"><span class="eyebrow__num">08</span> Hafa samband</p>
+          <h2 data-reveal>Viltu hitta G1?</h2>
+          <p data-reveal><span class="todo" data-todo>[TARS: kynning, tilboð eða prufa? Hver svarar?]</span></p>
+          <form class="form" data-reveal onsubmit="return false" aria-describedby="form-note">
+            <label>Nafn<input type="text" name="nafn" autocomplete="name" disabled /></label>
+            <label>Netfang<input type="email" name="netfang" autocomplete="email" disabled /></label>
+            <label>Skilaboð<textarea name="skilabod" rows="3" disabled></textarea></label>
+            <button class="btn" type="submit" disabled data-react="shrug">Senda fyrirspurn</button>
+            <p class="form__note" id="form-note">Formið er óvirkt í þessari vinnuútgáfu og sendir ekkert.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="foot__inner">
+        <p class="foot__name">Tars ehf.</p>
+        <p><span class="todo todo--soft">[TARS: netfang, sími og heimilisfang]</span></p>
+        <p class="foot__fine">Vinnuútgáfa 7.12.2026. Textinn er uppkast og hefur ekki verið samþykktur af Tars ehf. Tölur eru frá framleiðanda. 3D-líkanið byggir á opnum gögnum Unitree Robotics (BSD-3).</p>
+      </div>
+    </footer>
+  </body>
+</html>
